@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nome da Papelaria</title>
-<meta name="description" content="Papelaria com material escolar, escritório, presentes e muito mais. Peça pelo WhatsApp.">
+<title>Papelaria Gonzales</title>
+<meta name="description" content="Papelaria Gonzales: material escolar, escritório, presentes, papelaria criativa e personalizações. Peça pelo WhatsApp.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
@@ -30,14 +30,15 @@
       linear-gradient(90deg, transparent 56px, var(--margin) 56px, var(--margin) 58px, transparent 58px),
       repeating-linear-gradient(transparent 0 31px, var(--line) 31px 32px);
   }
-  .wrap { max-width: 960px; margin: 0 auto; padding: 0 24px 0 80px; }
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 0 24px 0 80px; }
   header { padding: 28px 0 8px; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
   .logo { font-family: "Caveat Brush", cursive; font-size: 1.8rem; color: var(--ink); text-decoration: none; }
   nav a { color: var(--text); text-decoration: none; font-weight: 600; margin-left: 20px; }
   nav a:hover, nav a:focus-visible { color: var(--ink); text-decoration: underline; }
-  .hero { padding: 56px 0 40px; }
-  h1 { font-family: "Caveat Brush", cursive; font-weight: 400; font-size: clamp(2.6rem, 8vw, 4.6rem); line-height: 1.05; color: var(--ink); margin: 0 0 16px; max-width: 14ch; }
-  .hero p { font-size: 1.15rem; max-width: 46ch; margin: 0 0 28px; }
+  .hero { padding: 24px 0 16px; }
+  .banner { display: block; width: 100%; height: auto; border: 2px solid var(--ink); border-radius: 12px; background: #fff3d6; }
+  .cta { margin: 24px 0 0; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   .btn { display: inline-block; background: var(--ink); color: #fff; padding: 14px 26px; border-radius: 8px; font-weight: 800; text-decoration: none; }
   .btn:hover, .btn:focus-visible { background: #15286b; outline: 3px solid var(--hi); outline-offset: 2px; }
   h2 { font-family: "Caveat Brush", cursive; font-weight: 400; font-size: 2.2rem; color: var(--ink); margin: 48px 0 16px; }
@@ -59,7 +60,7 @@
 <body>
 <div class="wrap">
   <header>
-    <a class="logo" href="#">Nome da Papelaria</a>
+    <a class="logo" href="#">Papelaria Gonzales</a>
     <nav>
       <a href="#produtos">Produtos</a>
       <a href="#contato">Contato</a>
@@ -68,9 +69,9 @@
 
   <main>
     <section class="hero">
-      <h1>Tudo para <mark>escrever</mark>, estudar e presentear</h1>
-      <p>Material escolar, escritório e presentes criativos. Escolha pelo WhatsApp e retire na loja ou receba em casa.</p>
-      <a class="btn" href="https://wa.me/5531999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20um%20pedido.">Fazer pedido no WhatsApp</a>
+      <h1 class="sr">Papelaria Gonzales: tudo para escrever, estudar e presentear</h1>
+      <img class="banner" src="hero.jpg" width="1600" height="900" alt="Papelaria Gonzales, LAH House. Material escolar, material de escritório, presentes, papelaria criativa e personalizações. Descubra um mundo de criatividade!">
+      <p class="cta"><a class="btn" href="https://wa.me/5531999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20um%20pedido.">Fazer pedido no WhatsApp</a></p>
     </section>
 
     <section id="produtos">
@@ -96,7 +97,7 @@
     </section>
   </main>
 
-  <footer>© 2026 Nome da Papelaria. Todos os direitos reservados.</footer>
+  <footer>© 2026 Papelaria Gonzales. Todos os direitos reservados.</footer>
 </div>
 </body>
 </html>
